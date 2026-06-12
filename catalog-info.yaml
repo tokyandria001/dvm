@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: dvm
+  description: dvm
+  annotations:
+    github.com/project-slug: tokyandria001/dvm
+spec:
+  type: service
+  lifecycle: experimental
+  owner: guests
